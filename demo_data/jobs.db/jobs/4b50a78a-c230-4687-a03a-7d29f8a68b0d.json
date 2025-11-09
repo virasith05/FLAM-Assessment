@@ -1,0 +1,23 @@
+{
+  "id": "4b50a78a-c230-4687-a03a-7d29f8a68b0d",
+  "command": "echo 'Hello from Job 1'",
+  "state": "pending",
+  "attempts": 0,
+  "max_retries": 3,
+  "priority": 2,
+  "timeout": null,
+  "run_at": null,
+  "created_at": "2025-11-09T16:54:38.951471+00:00",
+  "updated_at": "2025-11-09T16:54:38.951471+00:00",
+  "started_at": null,
+  "completed_at": null,
+  "metadata": {
+    "enqueued_by": "unknown",
+    "demo": "true",
+    "created_at": "2025-11-09 22:24:38"
+  },
+  "result": null,
+  "error": null,
+  "next_retry_at": null,
+  "output": null
+}

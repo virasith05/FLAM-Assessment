@@ -1,0 +1,23 @@
+{
+  "id": "fd13b84a-ee16-411d-9ae8-4fbd8c9f06ac",
+  "command": "echo 'High priority job completed'",
+  "state": "pending",
+  "attempts": 0,
+  "max_retries": 3,
+  "priority": 2,
+  "timeout": null,
+  "run_at": null,
+  "created_at": "2025-11-09T16:54:39.440992+00:00",
+  "updated_at": "2025-11-09T16:54:39.440992+00:00",
+  "started_at": null,
+  "completed_at": null,
+  "metadata": {
+    "enqueued_by": "unknown",
+    "demo": "true",
+    "created_at": "2025-11-09 22:24:39"
+  },
+  "result": null,
+  "error": null,
+  "next_retry_at": null,
+  "output": null
+}

@@ -1,0 +1,8 @@
+base_delay: 2
+data_dir: C:\Users\ASUS\.queuectl
+db_path: C:\Users\ASUS\Desktop\FLAM Assignment\queuectl\demo_data\jobs.db
+job_timeout: 3600
+log_level: INFO
+max_delay: 300
+max_retries: 3
+work_dir: C:\Users\ASUS\Desktop\FLAM Assignment\queuectl\demo_data\work
